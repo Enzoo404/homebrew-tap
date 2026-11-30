@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 cask "gravitybox" do
   version "1.3.0"
   sha256 "bed16310fe3abc1bf97394077bcbc1632cd1afe9c3b4f310490e616e9eafef31"
@@ -13,12 +15,12 @@ cask "gravitybox" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "GravityBox.app"
 
-  uninstall quit:      "local.gravitybox.app",
-            launchctl: "local.gravitybox.lifecycle"
+  uninstall launchctl: "local.gravitybox.lifecycle",
+            quit:      "local.gravitybox.app"
 
   zap trash: [
     "~/Library/Application Support/GravityBox",
