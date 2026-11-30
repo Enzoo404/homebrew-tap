@@ -1,6 +1,6 @@
 # Homebrew Tap for GravityBox
 
-Official Homebrew Cask tap for **[GravityBox](https://github.com/Enzoo404/gravitybox)** (macOS 14+ · Apple Silicon `arm64`).
+Official Homebrew Cask tap for **[GravityBox](https://github.com/Enzoo404/gravitybox)** (macOS 14+ · Apple Silicon `arm64`) — zero-patch local companion for Google Antigravity featuring an In-IDE Telemetry HUD, bilingual English/Chinese UI, 5h/weekly quotas, API cost analytics, safe account switching, and no-TUN proxy forwarding.
 
 ## Install
 
@@ -25,3 +25,10 @@ brew uninstall --cask --zap gravitybox
 ```
 
 Intel (`x86_64`) Macs are not covered by prebuilt releases; build from source in the [main repository](https://github.com/Enzoo404/gravitybox#architecture--build).
+
+## Links
+
+- Project Homepage & Screenshots: https://github.com/Enzoo404/gravitybox
+- Chinese Docs (简体中文): https://github.com/Enzoo404/gravitybox/blob/main/README_ZH.md
+- Releases & SHA-256 Checksums: https://github.com/Enzoo404/gravitybox/releases
+- Bug Reports & Feature Requests: https://github.com/Enzoo404/gravitybox/issues
