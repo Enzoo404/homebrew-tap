@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "gravitybox" do
-  version "1.3.0"
-  sha256 "bed16310fe3abc1bf97394077bcbc1632cd1afe9c3b4f310490e616e9eafef31"
+  version "1.3.1"
+  sha256 "75558eeab346fa1dd2462acafe84aed004781a26b5878941e19da2cb69f13988"
 
   url "https://github.com/Enzoo404/gravitybox/releases/download/v#{version}/GravityBox-#{version}-arm64.dmg"
   name "GravityBox"
